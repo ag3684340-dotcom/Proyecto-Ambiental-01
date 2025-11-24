@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animales y Ecosistema</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      margin: 0;
+      background: #eaf7ec;
+      font-family: 'Poppins', sans-serif;
+      color: #2c3e50;
+    }
+
+    header{
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1{
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section{
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    .contenedor{
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      text-align: left;
+      line-height: 1.8;
+      font-size: 21px;
+    }
+
+    .imagen{
+      width: 100%;
+      border-radius: 12px;
+      margin: 25px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    }
+
+    h2{
+      margin-top: 35px;
+      color: #27ae60;
+    }
+
+    ul{
+      padding-left: 20px;
+    }
+
+    li{
+      margin-bottom: 14px;
+    }
+
+    .volver{
+      display: inline-block;
+      margin-top: 40px;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+    }
+
+    .volver:hover{
+      background: #1e8d4f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Impacto de la Contaminación en Animales y Ecosistemas</h1>
+</header>
+
+<section>
+  <div class="contenedor">
+
+    <p>
+      La contaminación no solo afecta a los seres humanos, sino que tiene consecuencias devastadoras sobre los animales y 
+      el equilibrio de los ecosistemas. Cada desecho, químico o plástico arrojado al medio ambiente puede alterar 
+      hábitats, cadenas alimenticias y la biodiversidad.
+    </p>
+
+    <!-- Imagen 1 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/4c/2e/07/4c2e073d3b39d065a6b2d945cb15f92a.jpg" alt="Animales afectados por plástico">
+
+    <h2>1. Animales marinos en riesgo</h2>
+    <p>
+      Plásticos, redes de pesca y residuos químicos terminan en ríos y océanos, causando:
+    </p>
+    <ul>
+      <li>Asfixia o muerte de tortugas, aves y peces.</li>
+      <li>Ingestión de plástico que puede causar obstrucción intestinal.</li>
+      <li>Alteración de los ecosistemas acuáticos, afectando cadenas alimenticias.</li>
+    </ul>
+
+    <!-- Imagen 2 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/0b/0e/8f/0b0e8f7aa82c8f7f77f5b648d98c3b0d.jpg" alt="Contaminación en aves y mamíferos">
+
+    <h2>2. Aves y mamíferos terrestres</h2>
+    <p>
+      La basura en áreas urbanas y rurales provoca:
+    </p>
+    <ul>
+      <li>Intoxicación por ingestión de productos tóxicos.</li>
+      <li>Reducción de fuentes de alimento natural.</li>
+      <li>Aumento de accidentes y atrapamientos en plásticos y redes.</li>
+    </ul>
+
+    <!-- Imagen 3 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/7d/6f/09/7d6f09e5d908d3b592e869a8c25cbd63.jpg" alt="Bosques contaminados">
+
+    <h2>3. Ecosistemas terrestres</h2>
+    <p>
+      Los bosques y áreas verdes se ven afectados por la basura, incendios provocados por desechos y contaminantes
+      químicos que alteran el suelo, reducen la fertilidad y afectan la flora y fauna local.
+    </p>
+
+    <!-- Imagen 4 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/2a/77/92/2a7792ab2483db7ed4ee2b4e0cba1e6d.jpg" alt="Ríos contaminados">
+
+    <h2>4. Ecosistemas acuáticos</h2>
+    <p>
+      La contaminación de ríos, lagos y mares altera la composición química del agua y destruye hábitats de peces,
+      anfibios y microbios esenciales. Esto provoca desequilibrios en la cadena alimenticia y pérdida de biodiversidad.
+    </p>
+
+    <!-- Imagen 5 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/5b/fc/9b/5bfc9b4e6dcf9308ed99e3e68e0de6b3.jpg" alt="Efectos combinados en ecosistemas">
+
+    <h2>5. Consecuencias a largo plazo</h2>
+    <p>
+      La acumulación de basura y contaminación continua provoca cambios irreversibles en los ecosistemas:
+    </p>
+    <ul>
+      <li>Extinción de especies locales.</li>
+      <li>Pérdida de biodiversidad y hábitats naturales.</li>
+      <li>Alteración del equilibrio ecológico que afecta a toda la cadena de vida.</li>
+    </ul>
+
+  </div>
+
+  <a class="volver" href="index.html">⬅ Volver al Inicio</a>
+</section>
+
+</body>
+</html>

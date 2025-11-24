@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acciones de un Estudiante</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #eaf7ec;
+    color: #2c3e50;
+  }
+
+  header {
+    background: #27ae60;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 48px;
+    font-weight: 800;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+  }
+
+  .card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  }
+
+  .card h2 {
+    color: #27ae60;
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  .card p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .volver {
+    display: block;
+    width: max-content;
+    margin: 50px auto;
+    padding: 15px 35px;
+    background: #27ae60;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 30px;
+    transition: 0.3s;
+  }
+
+  .volver:hover {
+    background: #1e8d4f;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Qué Puede Hacer un Estudiante</h1>
+</header>
+
+<div class="grid">
+  <div class="card">
+    <h2>Reflexiona sobre tus hábitos</h2>
+    <p>Revisa cómo consumes agua, electricidad y productos desechables. Cambiar pequeños hábitos diarios reduce tu impacto ambiental.</p>
+  </div>
+
+  <div class="card">
+    <h2>Separación de residuos</h2>
+    <p>Organiza la basura en orgánicos, reciclables y no reciclables. Cada material que se separa correctamente ayuda a conservar recursos y proteger la naturaleza.</p>
+  </div>
+
+  <div class="card">
+    <h2>Participa en la comunidad</h2>
+    <p>Únete a campañas de limpieza, plantación de árboles o huertos escolares. Las acciones colectivas generan un impacto positivo real en tu entorno.</p>
+  </div>
+
+  <div class="card">
+    <h2>Educa y comparte</h2>
+    <p>Habla con amigos, familiares y compañeros sobre reciclaje, reducción de basura y cuidado ambiental. La educación es la herramienta más poderosa para cambiar hábitos.</p>
+  </div>
+
+  <div class="card">
+    <h2>Da ejemplo</h2>
+    <p>Ser responsable con el medio ambiente inspira a otros. Liderar con el ejemplo crea un efecto multiplicador que beneficia a toda tu comunidad.</p>
+  </div>
+</div>
+
+<a class="volver" href="index.html">⬅ Volver al Inicio</a>
+
+</body>
+</html>

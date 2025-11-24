@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Imágenes</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f2f7f4;
+      color: #2c3e50;
+    }
+
+    header {
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .imagen-item {
+      margin-bottom: 50px;
+      border-radius: 12px;
+      overflow: hidden;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s;
+    }
+
+    .imagen-item img {
+      width: 100%;
+      display: block;
+    }
+
+    .imagen-item:hover {
+      transform: scale(1.05);
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+    }
+
+    .volver:hover {
+      background: #1e8d4f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Galería de Imágenes</h1>
+</header>
+
+<section>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/2f/75/94/2f7594bc65a96770691725b2053911b9.jpg" alt="Imagen 1">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/e6/23/1e/e6231e656df413974b96513f8ccc77bb.jpg" alt="Imagen 2">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/bc/b0/7f/bcb07f9301a7449351ff7ae69622e3f9.jpg" alt="Imagen 3">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/e4/9f/6a/e49f6afe811e7a4973ff9884bc0cd5d6.jpg" alt="Imagen 4">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/6f/39/40/6f394035d6338f04ae9e028f344ea4b7.jpg" alt="Imagen 5">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/d6/13/11/d613110c67ef35d925aa9993bc9075df.jpg" alt="Imagen 6">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/c5/df/30/c5df3035396545771108953f4433246b.jpg" alt="Imagen 7">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/94/1a/fd/941afd78721abd093fc2a8c563dd6198.jpg" alt="Imagen 8">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/88/ed/14/88ed14082d5d9f655a521ffc5cf534d7.jpg" alt="Imagen 9">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/90/61/93/906193dbceb685115efcda8b6cebd682.jpg" alt="Imagen 10">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/a0/37/a7/a037a77fd83a45b42f8f5ddcdd9b6592.jpg" alt="Imagen 11">
+  </div>
+
+  <div class="imagen-item">
+    <img src="https://i.pinimg.com/736x/76/11/43/761143905b70b309ebe419e04733f176.jpg" alt="Imagen 12">
+  </div>
+
+  <a class="volver" href="index.html">⬅ Volver al Inicio</a>
+
+</section>
+
+</body>
+</html>

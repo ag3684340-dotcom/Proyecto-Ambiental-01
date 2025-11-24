@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impacto en la Salud</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      margin: 0;
+      background: #eaf7ec;
+      font-family: 'Poppins', sans-serif;
+      color: #2c3e50;
+    }
+
+    header{
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1{
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section{
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    .contenedor{
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      text-align: left;
+      line-height: 1.8;
+      font-size: 21px;
+    }
+
+    .imagen{
+      width: 100%;
+      border-radius: 12px;
+      margin: 25px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    }
+
+    h2{
+      margin-top: 35px;
+      color: #27ae60;
+    }
+
+    ul{
+      padding-left: 20px;
+    }
+
+    li{
+      margin-bottom: 14px;
+    }
+
+    .volver{
+      display: inline-block;
+      margin-top: 40px;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+    }
+
+    .volver:hover{
+      background: #1e8d4f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Impacto de la Contaminación en la Salud</h1>
+</header>
+
+<section>
+  <div class="contenedor">
+
+    <p>
+      La contaminación tiene efectos directos y graves sobre la salud humana. La exposición constante a residuos,
+      gases tóxicos, aguas contaminadas y basura acumulada puede causar enfermedades agudas y crónicas. Comprender
+      estos riesgos es fundamental para prevenir daños y mejorar la calidad de vida de la población.
+    </p>
+
+    <!-- Imagen 1 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/ea/13/4b/ea134b2f9b1f7e4eae3a4eae1b2c2e7f.jpg" alt="Enfermedades causadas por basura">
+
+    <h2>1. Enfermedades transmitidas por vectores</h2>
+    <p>
+      La acumulación de basura atrae mosquitos, ratas y cucarachas que son portadores de enfermedades como:
+    </p>
+    <ul>
+      <li>Dengue y chikungunya (mosquitos).</li>
+      <li>Leptospirosis y hantavirus (ratas).</li>
+      <li>Gastroenteritis y salmonelosis (cucarachas).</li>
+    </ul>
+
+    <!-- Imagen 2 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/11/fc/8a/11fc8a7b98e0c1f235b26d6b392fd6d3.jpg" alt="Contaminación del aire y respiración">
+
+    <h2>2. Problemas respiratorios y alergias</h2>
+    <p>
+      La quema de basura y la contaminación del aire provocan irritación en ojos, nariz y garganta, 
+      asma, bronquitis crónica y otros problemas respiratorios.
+    </p>
+
+    <!-- Imagen 3 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/8b/22/d1/8b22d14218f0c6c3d6d5a1f1f9bce9a2.jpg" alt="Contaminación del agua y enfermedades">
+
+    <h2>3. Enfermedades gastrointestinales</h2>
+    <p>
+      El consumo de agua contaminada con desechos y productos químicos genera diarreas, vómitos, cólera 
+      y deshidratación. Esto afecta principalmente a niños y personas vulnerables.
+    </p>
+
+    <!-- Imagen 4 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/f7/64/4b/f7644b22f2d19e79893e2397ed92e37f.jpg" alt="Estrés y salud mental">
+
+    <h2>4. Estrés y salud mental</h2>
+    <p>
+      Vivir cerca de lugares con basura acumulada genera estrés, ansiedad y disminuye la calidad de vida. 
+      El entorno limpio está relacionado con bienestar emocional y social.
+    </p>
+
+    <!-- Imagen 5 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/9a/f5/3c/9af53cde7e8921b6bb14d7e1f4b9aef1.jpg" alt="Exposición a químicos tóxicos">
+
+    <h2>5. Exposición a químicos y toxinas</h2>
+    <p>
+      La basura industrial y productos químicos liberan sustancias que pueden afectar órganos vitales, 
+      provocar cáncer o daños a largo plazo en el sistema nervioso y reproductivo.
+    </p>
+
+  </div>
+
+  <a class="volver" href="index.html">⬅ Volver al Inicio</a>
+</section>
+
+</body>
+</html>

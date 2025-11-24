@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como Estudiante</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      margin: 0;
+      background: #eaf7ec;
+      font-family: 'Poppins', sans-serif;
+      color: #2c3e50;
+    }
+
+    header{
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1{
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section{
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    .contenedor{
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      text-align: left;
+      line-height: 1.8;
+      font-size: 21px;
+    }
+
+    .imagen{
+      width: 100%;
+      border-radius: 12px;
+      margin: 25px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    }
+
+    h2{
+      margin-top: 35px;
+      color: #27ae60;
+    }
+
+    ul{
+      padding-left: 20px;
+    }
+
+    li{
+      margin-bottom: 14px;
+    }
+
+    .volver{
+      display: inline-block;
+      margin-top: 40px;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+    }
+
+    .volver:hover{
+      background: #1e8d4f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Qué Puede Hacer un Estudiante</h1>
+</header>
+
+<section>
+  <div class="contenedor">
+
+    <p>
+      Cada estudiante puede contribuir de manera significativa a la protección del medio ambiente y la reducción 
+      de la contaminación. Las acciones individuales y grupales generan un impacto positivo en la comunidad y 
+      fomentan hábitos responsables desde temprana edad.
+    </p>
+
+    <!-- Imagen 1 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/87/9b/33/879b33e9aeb97f3c5d6d7e34e89d30b1.jpg" alt="Reciclaje en la escuela">
+
+    <h2>1. Separar y reciclar</h2>
+    <p>
+      Organiza la separación de residuos en tu casa o escuela. Plásticos, papel, cartón y vidrio deben tener 
+      contenedores específicos. Esto facilita su reciclaje y evita que terminen en vertederos o ríos.
+    </p>
+
+    <!-- Imagen 2 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/24/1e/5a/241e5a51ab4e7d08e07d6f3c5a3b6b8f.jpg" alt="Campañas de limpieza">
+
+    <h2>2. Participar en campañas de limpieza</h2>
+    <p>
+      Únete a jornadas de limpieza en tu comunidad, parques, playas o ríos. Estas actividades sensibilizan y 
+      fomentan la responsabilidad ambiental.
+    </p>
+
+    <!-- Imagen 3 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/6c/17/9a/6c179a4f4d2d5c7e4f9e6c7d3c8b3f2a.jpg" alt="Educación ambiental">
+
+    <h2>3. Educar y concienciar a otros</h2>
+    <p>
+      Comparte conocimientos sobre el reciclaje, la reducción de basura y la protección del medio ambiente con 
+      tus compañeros, familiares y amigos. Cada acción educativa ayuda a crear un cambio positivo.
+    </p>
+
+    <!-- Imagen 4 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/5e/1b/7c/5e1b7c3b5f1a4e8d0b3f2d6e0c9d7f1c.jpg" alt="Reducir plásticos y residuos">
+
+    <h2>4. Reducir el uso de plásticos y productos desechables</h2>
+    <p>
+      Usa botellas reutilizables, bolsas de tela y envases sostenibles. Evita productos de un solo uso, lo que 
+      disminuye la contaminación en tu entorno.
+    </p>
+
+    <!-- Imagen 5 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/ff/4a/2c/ff4a2c3f1b8e6b7d8d2c4e5f3a1b0d2a.jpg" alt="Proyectos ambientales en escuelas">
+
+    <h2>5. Participar en proyectos ambientales escolares</h2>
+    <p>
+      Crea o únete a proyectos que promuevan el cuidado del medio ambiente en tu escuela, como huertos, 
+      reforestaciones, reciclaje o campañas de concientización. Estas acciones tienen un impacto directo 
+      en tu comunidad y fomentan liderazgo ambiental.
+    </p>
+
+  </div>
+
+  <a class="volver" href="index.html">⬅ Volver al Inicio</a>
+</section>
+
+</body>
+</html>

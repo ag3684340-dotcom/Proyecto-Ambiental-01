@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Causas Principales</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      margin: 0;
+      background: #eaf7ec;
+      font-family: 'Poppins', sans-serif;
+      color: #2c3e50;
+    }
+
+    header{
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1{
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section{
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    .contenedor{
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      text-align: left;
+      line-height: 1.8;
+      font-size: 21px;
+    }
+
+    .imagen{
+      width: 100%;
+      border-radius: 12px;
+      margin: 25px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    }
+
+    h2{
+      margin-top: 35px;
+      color: #27ae60;
+    }
+
+    ul{
+      padding-left: 20px;
+    }
+
+    li{
+      margin-bottom: 14px;
+    }
+
+    .volver{
+      display: inline-block;
+      margin-top: 40px;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+    }
+
+    .volver:hover{
+      background: #1e8d4f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Causas Principales de la Contaminación</h1>
+</header>
+
+<section>
+  <div class="contenedor">
+
+    <p>
+      La contaminación surge por diversas causas, muchas de ellas relacionadas con la actividad humana. 
+      Conocer estos factores es clave para poder aplicar soluciones efectivas y reducir los impactos negativos 
+      sobre el medio ambiente, la salud y los ecosistemas.
+    </p>
+
+    <!-- Imagen 1 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/f6/12/34/f61234c7d2e3d6b80ff1d72e52d4a6a0.jpg" alt="Contaminación industrial">
+
+    <h2>1. Actividades industriales</h2>
+    <p>
+      Las fábricas y plantas industriales generan grandes cantidades de residuos líquidos, sólidos y gases que contaminan
+      el aire, el agua y el suelo. La falta de tratamiento adecuado y la emisión de sustancias tóxicas afectan tanto a 
+      personas como a animales.
+    </p>
+
+    <!-- Imagen 2 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/5e/b4/1c/5eb41c65b1b36b1d2d75e9f3d3d9e60d.jpg" alt="Basura en calles">
+
+    <h2>2. Manejo inadecuado de residuos sólidos</h2>
+    <p>
+      La disposición incorrecta de basura en calles, ríos y vertederos ilegales provoca acumulación de desechos, 
+      contaminación de agua y suelos, proliferación de plagas y enfermedades.
+    </p>
+
+    <!-- Imagen 3 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/0f/2d/7e/0f2d7e4e1d60a3e4e5c2f5aee3e2b68f.jpg" alt="Uso de plásticos">
+
+    <h2>3. Uso excesivo de plásticos y materiales no biodegradables</h2>
+    <p>
+      Los plásticos, bolsas, envases y productos de un solo uso son difíciles de degradar y se acumulan en vertederos, 
+      ríos y mares, afectando la flora, fauna y la calidad ambiental.
+    </p>
+
+    <!-- Imagen 4 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/ed/3c/9a/ed3c9a21f1a79b63e2e6e9f1d1d50fa5.jpg" alt="Químicos y pesticidas">
+
+    <h2>4. Uso de productos químicos y pesticidas</h2>
+    <p>
+      La agricultura intensiva y el uso indiscriminado de pesticidas, herbicidas y fertilizantes químicos contaminan 
+      suelos y aguas, afectando la salud de animales y humanos y deteriorando los ecosistemas.
+    </p>
+
+    <!-- Imagen 5 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/f0/9b/8d/f09b8d3cfcac0a3f3b1b6dc7d54c123b.jpg" alt="Quema de residuos">
+
+    <h2>5. Quema de residuos y emisiones de gases</h2>
+    <p>
+      Quemar basura y residuos industriales libera gases tóxicos al aire, aumentando la contaminación atmosférica, 
+      provocando enfermedades respiratorias y contribuyendo al cambio climático.
+    </p>
+
+  </div>
+
+  <a class="volver" href="index.html">⬅ Volver al Inicio</a>
+</section>
+
+</body>
+</html>

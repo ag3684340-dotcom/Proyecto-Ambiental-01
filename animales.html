@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animales y Ecosistema</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background: #eaf7ec;
+      font-family: 'Poppins', sans-serif;
+      color: #2c3e50;
+    }
+
+    header {
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section {
+      padding: 50px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      max-width: 350px;
+      padding: 25px;
+      text-align: left;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: #27ae60;
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .card p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .volver {
+      display: block;
+      width: max-content;
+      margin: 40px auto 0 auto;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+      text-align: center;
+    }
+
+    .volver:hover {
+      background: #1e8d4f;
+    }
+
+    @media(max-width: 650px){
+      section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Impacto de la Contaminación en Animales y Ecosistemas</h1>
+</header>
+
+<section>
+  <div class="card">
+    <h3>Animales marinos en riesgo</h3>
+    <p>Plásticos y residuos químicos terminan en ríos y océanos, afectando tortugas, aves y peces, causando asfixia o ingestión de plástico.</p>
+  </div>
+
+  <div class="card">
+    <h3>Aves y mamíferos terrestres</h3>
+    <p>La basura provoca intoxicación, disminuye fuentes de alimento y aumenta atrapamientos en plásticos y redes.</p>
+  </div>
+
+  <div class="card">
+    <h3>Ecosistemas terrestres</h3>
+    <p>Desechos y químicos alteran bosques y suelos, reducen fertilidad y afectan flora y fauna local.</p>
+  </div>
+
+  <div class="card">
+    <h3>Ecosistemas acuáticos</h3>
+    <p>Ríos, lagos y mares contaminados alteran la composición química del agua y destruyen hábitats esenciales para peces y anfibios.</p>
+  </div>
+
+  <div class="card">
+    <h3>Consecuencias a largo plazo</h3>
+    <p>La acumulación de basura provoca extinción de especies, pérdida de biodiversidad y desequilibrio ecológico.</p>
+  </div>
+</section>
+
+<a class="volver" href="index.html">⬅ Volver al Inicio</a>
+
+</body>
+</html>

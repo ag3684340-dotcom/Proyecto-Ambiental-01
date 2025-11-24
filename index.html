@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Ambiental – Recolección de Basura</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #f2f7f4;
+        }
+
+        /* Fondo animado */
+        .hero {
+            height: auto;
+            padding: 40px 20px;
+            background-image: url("https://i.pinimg.com/1200x/a5/74/03/a57403843c2b61c849793e70c3a94492.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(1.05); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        h1 {
+            font-size: 3.3rem;
+            font-weight: 700;
+            text-shadow: 0px 4px 20px rgba(0,0,0,0.7);
+            animation: slideDown 1.4s ease;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-top: -10px;
+            text-shadow: 0px 2px 10px rgba(0,0,0,0.6);
+            animation: fadeUp 2s ease;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Botones animados */
+        .botones {
+            margin-top: 35px;
+            display: flex;
+            flex-wrap: wrap;       
+            justify-content: center;
+            gap: 20px;
+            max-width: 900px;
+        }
+
+        .boton {
+            background-color: #ffffffd8;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1a7431;
+            text-decoration: none;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+            backdrop-filter: blur(4px);
+        }
+
+        .boton:hover {
+            transform: scale(1.1);
+            background-color: #e8ffe8;
+            box-shadow: 0px 6px 22px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0d1f23;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- PORTADA ANIMADA -->
+    <section class="hero">
+        <h1>Proyecto Ambiental</h1>
+        <h3>Recolección y Manejo Responsable de la Basura</h3>
+
+        <div class="botones">
+            <a href="objetivo.html" class="boton">🎯 Objetivo Principal</a>
+            <a href="importancia.html" class="boton">⭐ Importancia</a>
+            <a href="lugares.html" class="boton">📍 Lugares Afectados</a>
+            <a href="soluciones.html" class="boton">💡 Soluciones</a>
+            <a href="tipos.html" class="boton">🌎 Tipos de Contaminación</a>
+            <a href="salud.html" class="boton">❤️ Impacto en la Salud</a>
+            <a href="animales.html" class="boton">🐾 Animales y Ecosistema</a>
+            <a href="causas.html" class="boton">⚠ Causas Principales</a>
+            <a href="estudiante.html" class="boton">🎒 Como Estudiante</a>
+            <a href="imagenes.html" class="boton">🖼 Galería de Imágenes</a>
+        </div>
+    </section>
+
+    <footer>
+        Página creada por <strong>Adonys y Alexis</strong> — 2025
+    </footer>
+
+</body>
+</html>

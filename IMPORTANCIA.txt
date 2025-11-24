@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Importancia</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      margin: 0;
+      background: #eaf7ec;
+      font-family: 'Poppins', sans-serif;
+      color: #2c3e50;
+    }
+
+    header{
+      background: #27ae60;
+      padding: 60px 25px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1{
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    section{
+      padding: 70px 40px;
+      text-align: center;
+    }
+
+    .contenedor{
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+      text-align: left;
+      line-height: 1.8;
+      font-size: 21px;
+    }
+
+    .imagen{
+      width: 100%;
+      border-radius: 12px;
+      margin: 25px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    }
+
+    ul{
+      padding-left: 20px;
+    }
+
+    li{
+      margin-bottom: 14px;
+    }
+
+    .volver{
+      display: inline-block;
+      margin-top: 40px;
+      padding: 15px 35px;
+      background: #27ae60;
+      color: white;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 30px;
+      transition: .3s;
+    }
+
+    .volver:hover{
+      background: #1e8d4f;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Importancia de la Recolección de Basura</h1>
+</header>
+
+<section>
+  <div class="contenedor">
+
+    <p>
+      La recolección adecuada de la basura es una de las acciones esenciales para mantener un ambiente limpio,
+      saludable y seguro para todos. Cuando los desechos no son manejados correctamente, se convierten en una 
+      amenaza para la salud humana, los animales, los ecosistemas y la estética del entorno. Por eso, entender la 
+      importancia de un manejo responsable es indispensable para cualquier comunidad.
+    </p>
+
+    <!-- Imagen 1 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/71/0c/87/710c87caeb6d80a8c39e99fd53c20f32.jpg" alt="Recolección de basura">
+
+    <h2>¿Por qué es tan importante?</h2>
+
+    <ul>
+      <li><strong>Evita enfermedades:</strong> La basura acumulada atrae ratas, cucarachas y mosquitos que transmiten infecciones peligrosas.</li>
+
+      <li><strong>Reduce la contaminación ambiental:</strong> La basura mal gestionada contamina ríos, mares, suelos y el aire.</li>
+
+      <li><strong>Protege a los animales:</strong> Muchas especies mueren por ingerir plástico o quedar atrapadas en desechos.</li>
+
+      <li><strong>Mejora la calidad de vida:</strong> Un entorno limpio genera bienestar, seguridad y espacios más agradables para convivir.</li>
+
+      <li><strong>Evita malos olores:</strong> La basura acumulada se descompone y libera gases desagradables y tóxicos.</li>
+
+      <li><strong>Fomenta hábitos responsables:</strong> Enseña a la comunidad sobre el orden, la limpieza y la importancia de cuidar el planeta.</li>
+    </ul>
+
+    <!-- Imagen 2 -->
+    <img class="imagen" src="https://i.pinimg.com/1200x/f2/fc/d2/f2fcd209ec02fa38110e00d2a8db33bc.jpg" alt="Medio ambiente limpio">
+
+    <h2>Impacto positivo en la comunidad</h2>
+
+    <p>
+      Cuando una comunidad mantiene hábitos de limpieza adecuados, se crea un ambiente más sano, seguro y 
+      visualmente agradable. Esto no solo mejora la salud de las personas, sino que también atrae turismo, fomenta 
+      el respeto por las áreas públicas y fortalece el compromiso ambiental de todos.
+      <br><br>
+      La correcta separación, recolección y disposición de los residuos es un paso clave para construir un futuro 
+      sostenible donde las próximas generaciones puedan vivir en un entorno limpio y equilibrado.
+    </p>
+
+  </div>
+
+  <a class="volver" href="index.html">⬅ Volver al Inicio</a>
+</section>
+
+</body>
+</html>
